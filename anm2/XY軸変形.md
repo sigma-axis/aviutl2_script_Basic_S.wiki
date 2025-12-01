@@ -42,3 +42,5 @@ https://github.com/user-attachments/assets/146133cf-f82f-4bc9-82ff-5dfc1b7d86d8
 ```
 
 - [「X軸」「Y軸」](#x軸-y軸)の `PI` による指定はできませんが，それぞれの入力ボックスに直接 Lua の数式として記述できます．
+
+「その他」サブグループ内に配置．
