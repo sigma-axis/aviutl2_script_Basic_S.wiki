@@ -2,7 +2,7 @@
 
 X, Y 軸方向に伸びたアンカーをマウス操作することで変形します．
 
-https://github.com/user-attachments/assets/146133cf-f82f-4bc9-82ff-5dfc1b7d86d8
+![XY軸変形の適用例](https://github.com/user-attachments/assets/5914edb9-1e4d-4e2a-a088-6b7cf7fb7989)
 
 初期状態だと，「フィルタ効果を追加」 :arrow_right: 「Basic_S」 :arrow_right: 「変形」から選択できます．
 
