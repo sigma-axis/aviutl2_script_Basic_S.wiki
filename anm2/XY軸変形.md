@@ -32,18 +32,28 @@ X軸の初期値は $(100, 0)$ (右向きの直線), Y軸は $(0, -100)$ (上向
 > [!TIP]
 > 両方 ON にした場合，[「X軸移動先」「Y軸移動先」](#x軸移動先x--x軸移動先y--y軸移動先x--y軸移動先y)で 2 次元正方行列を表現することになり，原理的には回転や拡大縮小を含めた 2 次元線形変換を全て実現できます．
 
+### 中心の位置を変更
+
+変形の中心位置を決定します．
+
+- OFF の場合，オブジェクトの回転中心を変形の中心とします．
+- ON の場合，オブジェクトの画像中央を変形の中心とします．
+
+初期値は ON.
+
 ### PI
 
 次の形の Lua テーブルを指定します (冒頭末尾の波括弧 (`{}`) は省略して記述):
 
 ```lua
 {
-  xX = num,         -- number 型で "X軸移動先X" を上書き，または nil.
-  xY = num,         -- number 型で "X軸移動先Y" を上書き，または nil.
-  stretch_X = bool, -- boolean 型で "X長さ変更" を上書き，または nil. 0 を false, 0 以外を true として number 型も可能．
-  yX = num,         -- number 型で "Y軸移動先X" を上書き，または nil.
-  yY = num,         -- number 型で "Y軸移動先Y" を上書き，または nil.
-  stretch_Y = bool, -- boolean 型で "Y長さ変更" を上書き，または nil. 0 を false, 0 以外を true として number 型も可能．
+  xX = num,           -- number 型で "X軸移動先X" を上書き，または nil.
+  xY = num,           -- number 型で "X軸移動先Y" を上書き，または nil.
+  stretch_X = bool,   -- boolean 型で "X長さ変更" を上書き，または nil. 0 を false, 0 以外を true として number 型も可能．
+  yX = num,           -- number 型で "Y軸移動先X" を上書き，または nil.
+  yY = num,           -- number 型で "Y軸移動先Y" を上書き，または nil.
+  stretch_Y = bool,   -- boolean 型で "Y長さ変更" を上書き，または nil. 0 を false, 0 以外を true として number 型も可能．
+  move_center = bool, -- boolean 型で "中心の位置を変更" を上書き，または nil. 0 を false, 0 以外を true として number 型も可能．
 }
 ```
 
