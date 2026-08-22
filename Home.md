@@ -4,7 +4,7 @@ AviUtl ExEdit2 用の汎用的な用途のスクリプト集です．[[リポジ
 
 [ダウンロードはこちら．](https://github.com/sigma-axis/aviutl2_script_Basic_S/releases) [紹介動画．](https://www.nicovideo.jp/watch/sm45523651)
 
-- この Wiki の記述内容はバージョン **v2.82** に基づきます．
+- この Wiki の記述内容はバージョン **v2.83** に基づきます．
 
 ##  お願い
 
