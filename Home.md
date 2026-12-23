@@ -1,6 +1,6 @@
 # Aviutl ExEdit2 スクリプト Basic_S
 
-AviUtl ExEdit2 用の汎用的な用途のスクリプト集です．[[リポジトリ](https://github.com/sigma-axis/aviutl2_script_Basic_S)]
+AviUtl ExEdit2 用の汎用的な用途のスクリプト集です．\[[リポジトリ](https://github.com/sigma-axis/aviutl2_script_Basic_S)\]
 
 [ダウンロードはこちら．](https://github.com/sigma-axis/aviutl2_script_Basic_S/releases) [紹介動画．](https://www.nicovideo.jp/watch/sm45523651)
 
